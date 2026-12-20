@@ -1,0 +1,12 @@
+{
+  "rewrites": [
+    {
+      "source": "/cinder",
+      "destination": "https://cinder-megiddo-cmd.vercel.app"
+    },
+    {
+      "source": "/cinder/:path*",
+      "destination": "https://cinder-megiddo-cmd.vercel.app/:path*"
+    }
+  ]
+}
